@@ -10,3 +10,5 @@ function na_remove_slug( $post_link, $post, $leavename ) {
     return $post_link;
 }
 add_filter( 'post_type_link', 'na_remove_slug', 10, 3 );
+
+?>
